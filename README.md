@@ -1,8 +1,8 @@
 # Degraded Clinical Dialogue Datasets (ACI-Bench & PriMock57)
 
-<!-- <p align="center">
+<p align="center">
   <img src="assets/banner.svg" alt="Waveform split into five zones, each showing one degradation type: ASR errors, dropped content, implied context, patient-facing, visual/physical" width="100%">
-</p> -->
+</p>
 ![*Closing Ambient Clinical Documentation Gaps with Automated Provider Queries*](https://code.amazon.com/packages/ClarificationDrivenSummarizationPublicDataset/blobs/mainline/--/assets/banner.svg?raw=1)
 
 This repository releases the degraded doctor–patient transcripts used in
